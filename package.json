@@ -147,7 +147,7 @@
     "electron-window-state": "^5.0.3",
     "get-port": "^7.2.0",
     "os-proxy-config": "^1.1.1",
-    "semver": "^7.2.1"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1",
