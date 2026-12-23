@@ -23,7 +23,7 @@
   "author": "Tim Perry",
   "license": "AGPL-3.0-or-later",
   "config": {
-    "httptoolkit-server-version": "1.27.4"
+    "httptoolkit-server-version": "1.28.0"
   },
   "build": {
     "appId": "tech.httptoolkit.desktop",
